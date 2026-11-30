@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://www.breitbart.com/news/iran-says-3-oil-tankers-struck-mines-and-other-mideast-news/",
-      "sent_at": "2026-10-30T01:00:55Z"
-    },
-    {
-      "url": "https://en.protothema.gr/2026/10/29/three-oil-tankers-engulfed-in-flames-after-striking-mines-in-strait-of-hormuz-iran-claims/",
-      "sent_at": "2026-10-30T01:00:55Z"
-    },
-    {
-      "url": "https://www.ajc.com/news/2026/10/iran-says-3-oil-tankers-struck-mines-and-other-mideast-news/",
-      "sent_at": "2026-10-30T01:00:55Z"
-    },
-    {
-      "url": "https://wtop.com/national/2026/10/iran-says-3-oil-tankers-struck-mines-and-other-mideast-news/",
-      "sent_at": "2026-10-30T01:00:55Z"
-    },
-    {
-      "url": "https://www.clickondetroit.com/news/world/2026/10/29/iran-says-3-oil-tankers-struck-mines-and-other-mideast-news/",
-      "sent_at": "2026-10-30T01:00:55Z"
-    },
-    {
       "url": "https://www.ndtv.com/world-news/iran-guards-say-halted-3-tankers-after-incidents-in-strait-of-hormuz-12259486",
       "sent_at": "2026-10-31T01:01:26Z"
     },
@@ -379,6 +359,14 @@
     {
       "url": "https://sputnikglobe.com/20261128/irgc-says-2-oil-tankers-hit-mines-near-strait-of-hormuz---reports-1125154982.html",
       "sent_at": "2026-11-29T01:00:52Z"
+    },
+    {
+      "url": "https://sputnikglobe.com/20261129/two-oil-tankers-strike-mines-in-strait-of-hormuz---irgc-1125160077.html",
+      "sent_at": "2026-11-30T01:00:56Z"
+    },
+    {
+      "url": "https://www.lokmattimes.com/international/iran-says-violating-oil-tanker-catches-fire-after-hitting-mines-east-of-hormuz-strait-a001-w02/",
+      "sent_at": "2026-11-30T01:00:56Z"
     }
   ]
 }

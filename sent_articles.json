@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://www.ndtv.com/world-news/iran-guards-say-halted-3-tankers-after-incidents-in-strait-of-hormuz-12259486",
-      "sent_at": "2026-10-31T01:01:26Z"
-    },
-    {
-      "url": "https://www.ajc.com/news/2026/10/iran-says-3-tankers-strike-mines-and-catch-fire-in-strait-of-hormuz-and-other-mideast-news/",
-      "sent_at": "2026-10-31T01:01:26Z"
-    },
-    {
-      "url": "https://www.ajc.com/news/2026/10/saudi-arabia-says-drone-intercepted-near-islams-holiest-city-and-other-mideast-news/",
-      "sent_at": "2026-10-31T01:01:26Z"
-    },
-    {
-      "url": "https://www.nzherald.co.nz/world/iran-says-four-tankers-on-fire-after-hitting-mines-in-strait-of-hormuz/ITK3VK3F3NATBEMVAJVLYKUWEY/",
-      "sent_at": "2026-10-31T01:01:26Z"
-    },
-    {
-      "url": "https://www.malaymail.com/news/world/2026/10/30/four-tankers-ablaze-in-strait-of-hormuz-as-iran-disputes-us-claim-that-sea-lanes-are-mine-free/241195",
-      "sent_at": "2026-10-31T01:01:26Z"
-    },
-    {
-      "url": "https://www.abc.net.au/news/2026-10-31/four-tankers-strike-mines-in-strait-of-hormuz/107332392",
-      "sent_at": "2026-11-01T01:00:53Z"
-    },
-    {
-      "url": "https://www.malaymail.com/news/world/2026/10/31/strait-of-hormuz-conflict-oman-rescues-sailors-as-iran-claims-tankers-hit-mines/241400",
-      "sent_at": "2026-11-01T01:00:53Z"
-    },
-    {
-      "url": "https://www.thehindubusinessline.com/economy/logistics/strait-of-hormuz-shipping-routes-cleared-of-iranian-sea-mines-vessels-transiting-freely-centcom-chief/article71648183.ece",
-      "sent_at": "2026-11-01T01:00:53Z"
-    },
-    {
-      "url": "https://www.newsbytesapp.com/news/world/tanker-attack-in-strait-of-hormuz/story",
-      "sent_at": "2026-11-01T01:00:53Z"
-    },
-    {
-      "url": "https://www.newsx.com/world/omans-navy-rescues-25-crew-members-from-panama-flagged-vessel-hit-off-musandam-in-strait-of-hormuz-288701/",
-      "sent_at": "2026-11-01T01:00:53Z"
-    },
-    {
       "url": "https://www.freepressjournal.in/world/iran-claims-2-oil-tankers-including-supertanker-exploded-after-allegedly-striking-naval-mines-in-strait-of-hormuz-video",
       "sent_at": "2026-11-03T01:00:57Z"
     },
@@ -367,6 +327,26 @@
     {
       "url": "https://www.lokmattimes.com/international/iran-says-violating-oil-tanker-catches-fire-after-hitting-mines-east-of-hormuz-strait-a001-w02/",
       "sent_at": "2026-11-30T01:00:56Z"
+    },
+    {
+      "url": "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/",
+      "sent_at": "2026-12-01T01:02:03Z"
+    },
+    {
+      "url": "https://www.middleeastmonitor.com/20261130-us-military-says-it-destroyed-iranian-drone-boat-trying-to-lay-mines-in-strait-of-hormuz/",
+      "sent_at": "2026-12-01T01:02:03Z"
+    },
+    {
+      "url": "https://nypost.com/2026/11/30/us-news/us-forces-destroy-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-military-says/",
+      "sent_at": "2026-12-01T01:02:03Z"
+    },
+    {
+      "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+      "sent_at": "2026-12-01T01:02:03Z"
+    },
+    {
+      "url": "https://www.newsbreak.com/fox-news-510075/5037818555423-us-forces-destroy-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-military-says",
+      "sent_at": "2026-12-01T01:02:03Z"
     }
   ]
 }

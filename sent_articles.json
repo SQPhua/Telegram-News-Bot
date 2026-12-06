@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://www.manilatimes.net/2026/11/05/world/tanker-struck-by-projectiles-in-the-persian-gulf-off-qatar-and-other-mideast-news/2462862",
-      "sent_at": "2026-11-06T01:00:50Z"
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/tanker-hit-by-two-projectiles-off-qatar-as-iran-reports-three-ships-striking-mines-in-strait-of-hormuz-2026-11-05-140486",
-      "sent_at": "2026-11-06T01:00:50Z"
-    },
-    {
-      "url": "https://www.ajc.com/news/2026/11/tanker-struck-by-projectiles-in-the-persian-gulf-off-qatar-and-other-mideast-news/",
-      "sent_at": "2026-11-06T01:00:50Z"
-    },
-    {
-      "url": "https://www.usnews.com/news/world/articles/2026-11-05/tanker-struck-by-projectiles-in-the-persian-gulf-off-qatar-and-other-mideast-news",
-      "sent_at": "2026-11-06T01:00:50Z"
-    },
-    {
-      "url": "https://www.middleeastmonitor.com/20261105-iran-says-4-oil-tankers-destroyed-by-sea-mines-in-strait-of-hormuz/",
-      "sent_at": "2026-11-06T01:00:50Z"
-    },
-    {
       "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-guards-say-two-tankers-caught-fire-in-hormuz/articleshow/135600544.cms",
       "sent_at": "2026-11-07T01:00:47Z"
     },
@@ -387,6 +367,18 @@
     {
       "url": "https://www.clickondetroit.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
       "sent_at": "2026-12-05T01:00:53Z"
+    },
+    {
+      "url": "https://www.greaterkashmir.com/world/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news-12867901",
+      "sent_at": "2026-12-06T01:00:51Z"
+    },
+    {
+      "url": "https://www.freepressjournal.in/world/us-destroys-second-iranian-sea-drone-attempting-to-plant-mines-in-strait-of-hormuz-in-a-week-watch",
+      "sent_at": "2026-12-06T01:00:51Z"
+    },
+    {
+      "url": "https://www.lokmattimes.com/international/us-forces-destroy-second-iranian-sea-drone-in-hormuz-strait-a001-w02/",
+      "sent_at": "2026-12-06T01:00:51Z"
     }
   ]
 }

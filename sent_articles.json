@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://www.timesnownews.com/world/middle-east/tanker-hit-twice-in-strait-of-hormuz-crew-missing-as-irgc-claims-more-ships-struck-mines-article-156524297",
-      "sent_at": "2026-11-18T01:01:22Z"
-    },
-    {
-      "url": "https://www.arkansasonline.com/news/2026/nov/17/third-us-aircraft-carrier-arrives-in-middle-east/",
-      "sent_at": "2026-11-18T01:01:22Z"
-    },
-    {
-      "url": "https://www.indiatvnews.com/news/world/oil-tanker-transiting-strait-of-hormuz-attacked-near-oman-fourth-incident-in-24-hours-latest-updates-2026-11-17-1059635",
-      "sent_at": "2026-11-18T01:01:22Z"
-    },
-    {
       "url": "https://www.newsbytesapp.com/news/world/iranian-navy-three-tankers-struck-mines-in-strait-of-hormuz/tldr",
       "sent_at": "2026-11-19T01:01:25Z"
     },
@@ -351,6 +339,18 @@
     {
       "url": "https://www.straitstimes.com/world/middle-east/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase",
       "sent_at": "2026-12-18T01:00:52Z"
+    },
+    {
+      "url": "https://www.thedailystar.net/news/world/news/irans-guards-say-four-tankers-exploded-after-hitting-mines-hormuz-4363866",
+      "sent_at": "2026-12-19T01:00:51Z"
+    },
+    {
+      "url": "https://www.manilatimes.net/2026/12/18/world/irans-guards-say-four-tankers-exploded-after-hitting-mines-in-hormuz/2494085",
+      "sent_at": "2026-12-19T01:00:51Z"
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/news/defence/iran-rules-out-us-talks-for-now-while-guards-claim-four-tankers-hit-mines-in-hormuz/articleshow/136837048.cms",
+      "sent_at": "2026-12-19T01:00:51Z"
     }
   ]
 }

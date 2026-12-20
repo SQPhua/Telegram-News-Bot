@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://www.newsbytesapp.com/news/world/iranian-navy-three-tankers-struck-mines-in-strait-of-hormuz/tldr",
-      "sent_at": "2026-11-19T01:01:25Z"
-    },
-    {
-      "url": "https://www.indiatoday.in/world/story/strait-of-hormuz-iran-three-tankers-sea-mines-route-violations-3041197-2026-11-18",
-      "sent_at": "2026-11-19T01:01:25Z"
-    },
-    {
-      "url": "https://www.pilotonline.com/2026/11/19/missile-attack-riyadh-mideast-news/",
-      "sent_at": "2026-11-20T01:00:50Z"
-    },
-    {
-      "url": "https://www.republicworld.com/world-news/iran-says-3-oil-tankers-catch-fire-after-hitting-mines-east-of-strait-of-hormuz-2026-11-19-141346",
-      "sent_at": "2026-11-20T01:00:50Z"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ralNvcWNINjUxbHBFZjh3RFRuYkFQei01TVhxUW01Z3h5eVdQenVSUHNidEpISHJVMFdtbXNvOXdKYWl5cEhCUXdrNHlNNFh5RlBnRmtMUlA?oc=5",
       "sent_at": "2026-11-21T01:01:27Z"
     },
@@ -351,6 +335,26 @@
     {
       "url": "https://economictimes.indiatimes.com/news/defence/iran-rules-out-us-talks-for-now-while-guards-claim-four-tankers-hit-mines-in-hormuz/articleshow/136837048.cms",
       "sent_at": "2026-12-19T01:00:51Z"
+    },
+    {
+      "url": "https://www.timesnownews.com/world/middle-east/iran-blames-naval-mines-for-hormuz-attacks-but-evidence-points-to-drones-and-missiles-report-article-156698760",
+      "sent_at": "2026-12-20T01:00:50Z"
+    },
+    {
+      "url": "https://www.europesays.com/3454117/",
+      "sent_at": "2026-12-20T01:00:50Z"
+    },
+    {
+      "url": "https://www.lokmattimes.com/international/iran-says-two-tankers-explode-after-hitting-mines-in-hormuz-strait-a001-w02/",
+      "sent_at": "2026-12-20T01:00:50Z"
+    },
+    {
+      "url": "https://www.firstpost.com/world/irans-mine-claims-in-strait-of-hormuz-contradicted-by-evidence-of-strikes-report-14067798.html",
+      "sent_at": "2026-12-20T01:00:50Z"
+    },
+    {
+      "url": "https://www.bangkokpost.com/world/3375311/analysis-debunks-irans-claims-of-mine-damage-to-ships",
+      "sent_at": "2026-12-20T01:00:50Z"
     }
   ]
 }

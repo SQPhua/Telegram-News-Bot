@@ -1,14 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzVFa1VhV0Vxd1NnWmVwUWhabDg3empvQmoxUkJTczE0WWlzNjB1WG1DR19Pb25DcFZRX0wybHlncC1YbGViWWtHYnFsMnVJY2FYZ2MzdEJLbjFkT2JINFFhOEVuMkVFb3RZSUI0T2xpX2NlYk9aODF4N0pTeXdvaXVXSGQwRXNWTEoydTVNTklkY21lY2dSMXVJb3FlSlNaZ25ZMk9XLW1VT0pMQUHSAbMBQVVfeXFMTUVGcjRwaUduRHRqbExfY2xrLTRlcjA3Wk1WNnJxSzNDR1ZhMVRQNmZQTzZuYU5hY1M4amIyc1V0VEpZeWg1d1VJNkpoc2xGeVBHN3FEenVWeGI2WXVVaTc4U3RyQzJpOU40N3JIRUZ0YVdUNHBOdkZPMlFpdVU3OExVNHZhVGxOUjl3XzJWdTkzX1ZIejhMalNJSHJvNDZHYXdIeXhWeEtvTHFkNzZyVUNsUlU?oc=5",
-      "sent_at": "2026-11-23T01:01:01Z"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MQXJxTFVOa05BVEtjbTNLMzN5X2J0VnZyMXpGbjJvRFdPMmc4WjhTb0hOQnM3dmhqd3V1eHpwbTkwYkx2WnJwNDVNWjZjbkIya0RZYmYxV3hmRWhs?oc=5",
-      "sent_at": "2026-11-23T01:01:01Z"
-    },
-    {
       "url": "https://www.freepressjournal.in/world/iran-claims-two-oil-supertankers-explode-after-striking-naval-mines-while-crossing-strait-of-hormuz-through-unauthorized-routes-video",
       "sent_at": "2026-11-24T01:00:54Z"
     },
@@ -335,6 +327,10 @@
     {
       "url": "https://www.tribuneindia.com/news/world/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report/",
       "sent_at": "2026-12-22T01:01:03Z"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+      "sent_at": "2026-12-23T01:01:05Z"
     }
   ]
 }

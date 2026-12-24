@@ -1,14 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://www.freepressjournal.in/world/iran-claims-two-oil-supertankers-explode-after-striking-naval-mines-while-crossing-strait-of-hormuz-through-unauthorized-routes-video",
-      "sent_at": "2026-11-24T01:00:54Z"
-    },
-    {
-      "url": "https://www.lokmattimes.com/international/hormuz-strait-two-supertankers-explode-after-hitting-mines-iran-claims-drone-shot-down-a001-w02/",
-      "sent_at": "2026-11-24T01:00:54Z"
-    },
-    {
       "url": "https://www.pilotonline.com/2026/11/24/iran-no-talks-us-mideast-news/",
       "sent_at": "2026-11-25T01:01:21Z"
     },
@@ -331,6 +323,14 @@
     {
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
       "sent_at": "2026-12-23T01:01:05Z"
+    },
+    {
+      "url": "https://www.lokmattimes.com/international/iran-irgc-claims-two-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait-a001-w02/",
+      "sent_at": "2026-12-24T01:01:04Z"
+    },
+    {
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+      "sent_at": "2026-12-24T01:01:04Z"
     }
   ]
 }

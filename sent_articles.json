@@ -1,14 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://sputnikglobe.com/20261129/two-oil-tankers-strike-mines-in-strait-of-hormuz---irgc-1125160077.html",
-      "sent_at": "2026-11-30T01:00:56Z"
-    },
-    {
-      "url": "https://www.lokmattimes.com/international/iran-says-violating-oil-tanker-catches-fire-after-hitting-mines-east-of-hormuz-strait-a001-w02/",
-      "sent_at": "2026-11-30T01:00:56Z"
-    },
-    {
       "url": "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/",
       "sent_at": "2026-12-01T01:02:03Z"
     },
@@ -395,6 +387,18 @@
     {
       "url": "https://www.thegatewaypundit.com/2026/12/video-us-strikes-suspected-mine-laying-iranian-sea/",
       "sent_at": "2026-12-30T01:00:53Z"
+    },
+    {
+      "url": "https://www.devdiscourse.com/article/international/4026955-iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms",
+      "sent_at": "2026-12-31T01:01:08Z"
+    },
+    {
+      "url": "https://www.tribuneindia.com/news/world/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms/",
+      "sent_at": "2026-12-31T01:01:08Z"
+    },
+    {
+      "url": "https://www.lokmattimes.com/international/iran-claims-oil-tankers-hit-mines-near-strait-of-hormuz-warns-shipping-firms-a001-w01/",
+      "sent_at": "2026-12-31T01:01:08Z"
     }
   ]
 }
